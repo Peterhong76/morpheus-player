@@ -85,3 +85,15 @@ body[data-page=home] .closing{padding:12px 0;}
 .tips{padding-left:1.45rem;line-height:1.8}.tips li::marker{color:var(--accent);font-weight:bold}
 @media(min-width:851px){.editorial #photos{grid-template-columns:38% 1fr;gap:5%}}
 @media(max-width:600px){.mapPhoto b:first-of-type{top:7%;left:68%}.mapPhoto b:last-child{left:63%}}
+
+.editorial>section#magic{grid-template-columns:34% minmax(0,1fr);gap:6%;align-items:start}
+#magic .muted{margin-top:0}
+#mouse{grid-template-columns:32% minmax(0,1fr);gap:5%}
+#mouse .device{line-height:1.35;padding-top:18px}
+#mouse article b{min-width:50px;white-space:nowrap}
+.gestures{border-collapse:collapse;width:100%;table-layout:fixed;font-size:.93rem;line-height:1.5;margin:12px 0 20px;overflow-wrap:anywhere}
+.gestures th,.gestures td{padding:14px 8px;text-align:start;border-bottom:1px solid #ffffff20}
+.gestures thead th{color:var(--accent);font-weight:600}
+.gestures td{color:#d0dce4}
+#mouse .compat,#magic .compat{border-inline-start:2px solid var(--accent);padding-inline-start:14px;font-size:.95rem;color:#def6f0;margin:20px 0}
+@media(max-width:850px){#mouse,.editorial>section#magic{grid-template-columns:minmax(0,1fr);gap:16px}.gestures{font-size:.85rem}.gestures th,.gestures td{padding:11px 4px}#mouse article{gap:8px}}

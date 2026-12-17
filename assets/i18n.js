@@ -170,7 +170,10 @@ window.MORPHEUS_TEXT = {
     "mouse25": "Explore Magic Mouse controls",
     "mouse26": "Close any open menu first. Click the picture to show or hide controls. Use the play or pause button on the bar.",
     "mouse27": "Window or cinema",
-    "mouse28": "No zoom"
+    "mouse28": "No zoom",
+    "windowTitle": "A film in your living room.",
+    "windowText": "Tap the picture to reveal the timeline and playback controls. Choose an audio track and subtitles, then tap again to hide the controls.",
+    "windowAlt": "Video playing in a window with playback controls visible"
   },
   "zh-Hans": {
     "home": "首页",
@@ -343,7 +346,10 @@ window.MORPHEUS_TEXT = {
     "mouse25": "查看妙控鼠标操作指南",
     "mouse26": "滑动前，先收起打开的菜单。点击画面可显示或隐藏控件，播放或暂停请点控制栏上的按钮。",
     "mouse27": "窗口与影院",
-    "mouse28": "不支持缩放"
+    "mouse28": "不支持缩放",
+    "windowTitle": "在客厅里，打开一部电影。",
+    "windowText": "轻点画面，进度条和播放按钮就会出现。切换音轨、选好字幕，再轻点一下，收起控件继续看。",
+    "windowAlt": "窗口模式下的视频画面和播放控件"
   },
   "zh-Hant": {
     "home": "首頁",
@@ -516,7 +522,10 @@ window.MORPHEUS_TEXT = {
     "mouse25": "查看巧控滑鼠操作指南",
     "mouse26": "滑動前先關閉選單。點按畫面顯示或隱藏控制項，播放或暫停請點控制列按鈕。",
     "mouse27": "視窗與影院",
-    "mouse28": "不支援縮放"
+    "mouse28": "不支援縮放",
+    "windowTitle": "在客廳裡，打開一部電影。",
+    "windowText": "輕點畫面，進度列和播放按鈕就會出現。切換音軌、選好字幕，再輕點一下，隱藏控制項繼續觀看。",
+    "windowAlt": "視窗模式的影片與播放控制項"
   },
   "ja": {
     "home": "ホーム",
@@ -689,7 +698,10 @@ window.MORPHEUS_TEXT = {
     "mouse25": "Magic Mouse の使い方",
     "mouse26": "先にメニューを閉じます。画面のクリックで操作部を表示・非表示にし、再生や一時停止はバーのボタンで行います。",
     "mouse27": "ウインドウ・映画館",
-    "mouse28": "ズーム不可"
+    "mouse28": "ズーム不可",
+    "windowTitle": "リビングで映画を楽しむ。",
+    "windowText": "画面をタップすると、再生バーと操作ボタンが表示されます。音声と字幕を選んだら、もう一度タップして操作部を隠せます。",
+    "windowAlt": "ウインドウでの動画再生と操作ボタン"
   },
   "de": {
     "home": "Startseite",
@@ -862,7 +874,10 @@ window.MORPHEUS_TEXT = {
     "mouse25": "Magic Mouse im Detail",
     "mouse26": "Schließe zuerst offene Menüs. Klicke ins Bild, um die Steuerung ein- oder auszublenden. Nutze die Tasten zum Abspielen und Pausieren.",
     "mouse27": "Fenster oder Kino",
-    "mouse28": "Kein Zoom"
+    "mouse28": "Kein Zoom",
+    "windowTitle": "Ein Film im Wohnzimmer.",
+    "windowText": "Tippe auf das Bild, um die Zeitleiste und die Wiedergabesteuerung einzublenden. Wähle Tonspur und Untertitel aus und tippe erneut, um die Steuerung auszublenden.",
+    "windowAlt": "Film im Fenster mit eingeblendeter Wiedergabesteuerung"
   },
   "ko": {
     "home": "홈",
@@ -1035,6 +1050,9 @@ window.MORPHEUS_TEXT = {
     "mouse25": "Magic Mouse 사용법",
     "mouse26": "메뉴를 먼저 닫으세요. 화면을 클릭하면 제어기가 표시되거나 숨겨집니다. 재생과 일시 정지는 막대의 버튼을 클릭하세요.",
     "mouse27": "윈도우 및 영화관",
-    "mouse28": "확대 및 축소 불가"
+    "mouse28": "확대 및 축소 불가",
+    "windowTitle": "거실에서 영화를 즐기세요.",
+    "windowText": "화면을 탭하면 진행 막대와 재생 제어기가 나타납니다. 오디오 트랙과 자막을 선택한 후 다시 탭하면 제어기가 숨겨집니다.",
+    "windowAlt": "창에서 재생 중인 영상과 재생 제어기"
   }
 };
